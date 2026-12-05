@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook and local tooling state
+.ipynb_checkpoints/
+.lean/
+.env
+.env.*
+!.env.example
+
+# Downloaded market data and generated LEAN results
+data/
+output/
+backtests/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
