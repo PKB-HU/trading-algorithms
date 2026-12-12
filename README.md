@@ -1,6 +1,6 @@
 # Trading Algorithms
 
-Research projects and systematic trading experiments .
+Research projects and systematic trading experiments.
 
 ## Research projects
 
